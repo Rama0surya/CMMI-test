@@ -1,0 +1,1 @@
+print("gass kampus")
